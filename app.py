@@ -60,7 +60,7 @@ with st.container(border=True):
         st.metric('Departamentos', num_deptos, border=True)
 
     with col4:
-        st.metric('Municipios',num_mpios, border=True)
+        st.metric('Municipios', num_mpios, border=True)
     
     if st.checkbox('Mostrar detalles de la fuente de los datos'):
         st.write('Conjunto de datos obtenidos del portal de datos abiertos del Gobierno Nacional de Colombia.')
