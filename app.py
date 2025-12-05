@@ -67,4 +67,4 @@ with st.container(border=True):
         st.write('Disponible en: https://www.datos.gov.co/Minas-y-Energ-a/Estado-de-la-prestaci-n-del-servicio-de-energ-a-en/3ebi-d83g')
     
     with st.expander('Ver conjunto de Datos completo'):
-        st.dataframe(df_cont) 
+        st.dataframe(df_cont)
