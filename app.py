@@ -63,7 +63,7 @@ with st.container(border=True):
         st.metric('Municipios', num_mpios, border=True)
     
     if st.checkbox('Mostrar detalles de la fuente de los datos'):
-        st.write('Conjunto de datos obtenidos del portal de datos abiertos del Gobierno Nacional de Colombia')
+        st.write('Conjunto de datos obtenidos del portal de datos abiertos del Gobierno Nacional de Colombia.')
         st.write('Disponible en: https://www.datos.gov.co/Minas-y-Energ-a/Estado-de-la-prestaci-n-del-servicio-de-energ-a-en/3ebi-d83g')
     
     with st.expander('Ver conjunto de Datos completo'):
