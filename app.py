@@ -4,7 +4,7 @@ import pandas as pd
 ################################################
 ###### CARGA, PREPROCESAMIENTO Y ANÁLISIS ######
 ################################################
-
+ 
 ### CARGA DE LOS DATOS
 url = './data/zni.csv'
 df_original = pd.read_csv(url)
